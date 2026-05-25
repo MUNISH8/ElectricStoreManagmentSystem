@@ -1,0 +1,242 @@
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Billing.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Categories.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Customers.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.items.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Login.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Properties.Resources.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.GenerateResource.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.AssemblyInfoInputs.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.AssemblyInfo.cs
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.CoreCompileInputs.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.exe
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.deps.json
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.runtimeconfig.json
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.pdb
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\refint\ElectricShopTest.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.pdb
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.genruntimeconfig.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ref\ElectricShopTest.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.dll.config
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Azure.Core.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Azure.Identity.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\System.ClientModel.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\System.Memory.Data.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\System.Runtime.Caching.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.Tools.Schema.Sql.UnitTesting.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.Tools.Schema.Sql.UnitTestingAdapter.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.AssemblyReference.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\Electric.77BE0858.Up2Date
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.exe
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.dll.config
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.deps.json
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.runtimeconfig.json
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.pdb
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.Tools.Schema.Sql.UnitTesting.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.Tools.Schema.Sql.UnitTestingAdapter.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.AssemblyReference.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Billing.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Customers.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.items.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Login.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Properties.Resources.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.GenerateResource.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.AssemblyInfoInputs.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.AssemblyInfo.cs
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.CoreCompileInputs.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\Electric.77BE0858.Up2Date
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\refint\ElectricShopTest.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.pdb
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.genruntimeconfig.cache
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ref\ElectricShopTest.dll
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.LowStockForm.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Registration.resources
+D:\C# code\ElectricShopTest\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Form1.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.exe
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.dll.config
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.deps.json
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.runtimeconfig.json
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.pdb
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.Tools.Schema.Sql.UnitTesting.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.Tools.Schema.Sql.UnitTestingAdapter.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.AssemblyReference.cache
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Billing.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Customers.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Form1.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.items.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Login.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.LowStockForm.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Properties.Resources.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Registration.resources
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.GenerateResource.cache
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.AssemblyInfoInputs.cache
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.AssemblyInfo.cs
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.CoreCompileInputs.cache
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\Electric.77BE0858.Up2Date
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\refint\ElectricShopTest.dll
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.pdb
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.genruntimeconfig.cache
+D:\C# code\ElectricShopTest(Main)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ref\ElectricShopTest.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.exe
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.dll.config
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.deps.json
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.runtimeconfig.json
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ElectricShopTest.pdb
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.Tools.Schema.Sql.UnitTesting.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\bin\Debug\net10.0-windows\Microsoft.Data.Tools.Schema.Sql.UnitTestingAdapter.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.AssemblyReference.cache
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Billing.resources
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Customers.resources
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Form1.resources
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.items.resources
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Login.resources
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.LowStockForm.resources
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Properties.Resources.resources
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.Registration.resources
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.GenerateResource.cache
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.AssemblyInfoInputs.cache
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.AssemblyInfo.cs
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.csproj.CoreCompileInputs.cache
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\Electric.77BE0858.Up2Date
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\refint\ElectricShopTest.dll
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.pdb
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ElectricShopTest.genruntimeconfig.cache
+D:\C# code\ElectricShopTest(Main Final)\ElectricShopTest\ElectricShopTest\obj\Debug\net10.0-windows\ref\ElectricShopTest.dll
